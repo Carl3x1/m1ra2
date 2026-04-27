@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Componentes</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+    </head>
+    <body>
+        <p style="text-align: right;">Instituto Técnico de Capacitación y
+            Productividad - INTECAP</p>
+        <p style="text-align: right;"> Centro de Capacitación en Tecnologías de
+            la Información y las Comunicaciones (TIC ́s)</p>
+        <p style="text-align: right;">Desarrollador FullStack</p>
+        <hr>
+        <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    Inicio
+                </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav w-100 text-center">
+                        <li class="nav-item flex-fill">
+                            <a class="nav-link active"
+                                href="pagina2.html">Conceptos</a>
+                        </li>
+                        <li class="nav-item flex-fill">
+                            <a class="nav-link" href="pagina3.html">Tablas</a>
+                        </li>
+                        <li class="nav-item flex-fill">
+                            <a class="nav-link"
+                                href="pagina4.html">Componentes</a>
+                        </li>
+                        <li class="nav-item flex-fill">
+                            <a class="nav-link"
+                                href="pagina5.html">Cuadrícula</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <header class="text-center mt-4">
+            <h2>Actividad para desarollar hablidades y destrezas</h2>
+        </header>
+        <p class="text-center">Introducción a Framework CSS y JS (Bootstrap)</p>
+        <div class="container mt-4">
+            <h4>Botones</h4>
+            <button class="btn btn-primary">Primario</button>
+            <button class="btn btn-success">Éxito</button>
+            <button class="btn btn-danger">Peligro</button>
+            <h4 class="mt-4">Grupo de botones</h4>
+            <div class="btn-group">
+                <button class="btn btn-primary">1</button>
+                <button class="btn btn-secondary">2</button>
+                <button class="btn btn-dark">3</button>
+            </div>
+            <h4 class="mt-4">Cards</h4>
+            <div class="card" style="width: 18rem;">
+                <img src="img/modern-car-driving-city.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Ejemplo Card</h5>
+                    <p class="card-text">Ejemplo de tarjeta con Bootstrap.</p>
+                </div>
+            </div>
+            <h4 class="mt-4">Collapse</h4>
+            <button class="btn btn-warning" data-bs-toggle="collapse"
+                data-bs-target="#demo">Mostrar</button>
+            <div id="demo" class="collapse mt-2">
+                Contenido oculto con collapse
+            </div>
+            <h4 class="mt-4">Dropdown</h4>
+            <div class="dropdown">
+                <button class="btn btn-info dropdown-toggle"
+                    data-bs-toggle="dropdown">
+                    Menú
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                    <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                </ul>
+            </div>
+            <h4 class="mt-4">List Group</h4>
+            <ul class="list-group">
+                <li class="list-group-item">Elemento 1</li>
+                <li class="list-group-item">Elemento 2</li>
+                <li class="list-group-item">Elemento 3</li>
+            </ul>
+            <h4 class="mt-4">Modal</h4>
+            <button class="btn btn-primary" data-bs-toggle="modal"
+                data-bs-target="#miModal">
+                Abrir Modal
+            </button>
+            <div class="modal fade" id="miModal">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Modal</h5>
+                            <button class="btn-close"
+                                data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            Contenido del modal
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h4 class="mt-4">Popover</h4>
+            <button class="btn btn-secondary" data-bs-toggle="popover"
+                data-bs-content="Contenido del popover">
+                Click
+            </button>
+            <h4 class="mt-4">Tooltip</h4>
+            <button class="btn btn-dark" data-bs-toggle="tooltip"
+                title="Tooltip ejemplo">
+                Pasa el mouse
+            </button>
+            <h4 class="mt-4">Toast</h4>
+            <button class="btn btn-success" onclick="mostrarToast()">Mostrar
+                Toast</button>
+            <div class="toast position-fixed bottom-0 end-0 p-3" id="miToast">
+                <div class="toast-header">
+                    <strong class="me-auto">Notificación</strong>
+                    <button class="btn-close" data-bs-dismiss="toast"></button>
+                </div>
+                <div class="toast-body">
+                    Esto es un toast
+                </div>
+            </div>
+            <h4 class="mt-4">Scrollspy</h4>
+            <nav id="navbarScrollspy" class="navbar bg-light px-3 mb-3">
+                <a class="navbar-brand" href="#">Secciones</a>
+                <ul class="nav nav-pills">
+                    <li class="nav-item"><a class="nav-link" href="#s1">Sección
+                            1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#s2">Sección
+                            2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#s3">Sección
+                            3</a></li>
+                </ul>
+            </nav>
+            <div data-bs-spy="scroll" data-bs-target="#navbarScrollspy"
+                data-bs-offset="0" class="border p-3"
+                style="height:200px; overflow-y:scroll;">
+                <h5 id="s1">Sección 1</h5>
+                <p>Contenido de ejemplo para scrollspy</p>
+                <h5 id="s2">Sección 2</h5>
+                <p>Contenido de ejemplo para scrollspy</p>
+                <h5 id="s3">Sección 3</h5>
+                <p>Contenido de ejemplo para scrollspy</p>
+            </div>
+        </div>
+        <script>
+    var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
+    popoverTriggerList.map(function (el) {
+        return new bootstrap.Popover(el)
+    })
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    tooltipTriggerList.map(function (el) {
+        return new bootstrap.Tooltip(el)
+    })
+    function mostrarToast() {
+        var toast = new bootstrap.Toast(document.getElementById('miToast'))
+        toast.show()
+    }
+</script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
